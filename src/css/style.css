@@ -1,0 +1,75 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+table{
+    color: white;
+    width: 50vh;
+    height: 50vh;
+    margin: 0;
+    border-collapse: collapse;
+}
+
+td[data-row="1"][data-col="3"],
+td[data-row="1"][data-col="4"],
+td[data-row="1"][data-col="6"],
+td[data-row="1"][data-col="7"],
+td[data-row="2"][data-col="2"],
+td[data-row="2"][data-col="5"],
+td[data-row="2"][data-col="8"],
+td[data-row="3"][data-col="1"],
+td[data-row="3"][data-col="9"],
+td[data-row="4"][data-col="1"],
+td[data-row="4"][data-col="9"],
+td[data-row="5"][data-col="1"],
+td[data-row="5"][data-col="9"],
+td[data-row="6"][data-col="2"],
+td[data-row="6"][data-col="8"],
+td[data-row="7"][data-col="3"],
+td[data-row="7"][data-col="7"],
+td[data-row="8"][data-col="4"],
+td[data-row="8"][data-col="6"],
+td[data-row="9"][data-col="5"]{
+    background-color: black;
+    color: black;
+}
+
+
+td[data-row="2"][data-col="3"],
+td[data-row="2"][data-col="4"],
+td[data-row="2"][data-col="6"],
+td[data-row="2"][data-col="7"],
+td[data-row="3"][data-col="2"],
+td[data-row="3"][data-col="4"],
+td[data-row="3"][data-col="5"],
+td[data-row="3"][data-col="6"],
+td[data-row="3"][data-col="7"],
+td[data-row="3"][data-col="8"],
+td[data-row="4"][data-col="2"],
+td[data-row="4"][data-col="3"],
+td[data-row="4"][data-col="4"],
+td[data-row="4"][data-col="5"],
+td[data-row="4"][data-col="6"],
+td[data-row="4"][data-col="7"],
+td[data-row="4"][data-col="8"],
+td[data-row="5"][data-col="2"],
+td[data-row="5"][data-col="3"],
+td[data-row="5"][data-col="4"],
+td[data-row="5"][data-col="5"],
+td[data-row="5"][data-col="6"],
+td[data-row="5"][data-col="7"],
+td[data-row="5"][data-col="8"],
+td[data-row="6"][data-col="3"],
+td[data-row="6"][data-col="4"],
+td[data-row="6"][data-col="5"],
+td[data-row="6"][data-col="6"],
+td[data-row="6"][data-col="7"],
+td[data-row="7"][data-col="4"],
+td[data-row="7"][data-col="5"],
+td[data-row="7"][data-col="6"],
+td[data-row="8"][data-col="5"]{
+    background-color: red;
+    color: red;
+}
